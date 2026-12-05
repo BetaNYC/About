@@ -10,7 +10,7 @@ This policy applies to www.beta.nyc, every subdomain of beta.nyc, betanyc.us, an
 
 ### Visiting our sites
 
-We use Google Analytics, loaded through Google Tag Manager, to see how our sites are used, including some of the maps and tools at betanyc.github.io: which pages people visit, the approximate location a visit comes from (based on IP address), and the kind of device and browser in use. We read these reports in aggregate to decide what to improve. [Google's privacy policy](https://policies.google.com/privacy) covers how Google handles this data.
+We count visits to see how our sites are used, including the maps and tools we publish at betanyc.github.io. Depending on the site, we use Google Analytics, loaded through Google Tag Manager, or GoatCounter, an open-source counter that sets no cookies. These tools record which pages people visit, the site a visit came from, the approximate location a visit comes from (based on IP address), and the kind of device and browser in use. We read these reports in aggregate to decide what to improve. [Google's privacy policy](https://policies.google.com/privacy) and [GoatCounter's privacy notes](https://www.goatcounter.com/help/privacy) cover how each handles this data.
 
 ### Leaving a comment
 
@@ -159,6 +159,8 @@ When we change this policy, we will post the new version on this page, update th
 ## Questions
 
 Questions, corrections, and requests about your information go to privacy@beta.nyc. A person reads that inbox. If the answer you get does not settle the matter, you can raise it with our executive director, Noel Hidalgo, through the same address.
+
+**What changed on December 4, 2026 (second update).** We now describe how we count visits in general terms, and added GoatCounter, an open-source visit counter that sets no cookies, to the tools we use.
 
 **What changed on December 4, 2026.** We added the maps and tools we publish at betanyc.github.io, such as BikeStat, to what this policy covers. Some of them will use Google Analytics, as described under "Visiting our sites." BikeStat does not use it yet. We are describing it here first, which is the order we promised.
 

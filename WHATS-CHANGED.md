@@ -7,6 +7,12 @@ This page lists the changes to this repository, BetaNYC's public copy of its org
 
 There is no separate website for this page: this file on GitHub is the page. To report a mistake in this repository or ask for a change, [open an issue on GitHub](https://github.com/BetaNYC/About/issues).
 
+## 2026-12-04: Privacy Policy version 2.9
+
+- **Tags:** Site
+- **What changed:** Version 2.9 was copied in. "Visiting our sites" now describes how BetaNYC counts visits in general terms, and names GoatCounter, an open-source visit counter that sets no cookies, alongside Google Analytics. Versions 2.7 (November 26, 2026) and 2.8 (earlier on December 4, 2026) were copied in without an entry on this page, and the policies index still listed version 2.7; it now gives version 2.9.
+- **More detail:** [The Privacy Policy](policies/privacy-policy.md)
+
 ## 2026-11-24: Privacy Policy version 2.6
 
 - **Tags:** Site
