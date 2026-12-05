@@ -4,13 +4,13 @@ BetaNYC is a civic organization dedicated to improving lives in New York through
 
 ## What this policy covers
 
-This policy applies to www.beta.nyc, every subdomain of beta.nyc, betanyc.us, and betanyc.org. It also covers the newsletter signups, event registrations, and donations we run through outside services, the platforms where our community gathers, and the tools we keep our records in. Those services and platforms have their own privacy policies, and we link to them below.
+This policy applies to www.beta.nyc, every subdomain of beta.nyc, betanyc.us, and betanyc.org, and to the maps and tools we publish at betanyc.github.io. It also covers the newsletter signups, event registrations, and donations we run through outside services, the platforms where our community gathers, and the tools we keep our records in. Those services and platforms have their own privacy policies, and we link to them below.
 
 ## What we collect and why
 
 ### Visiting our sites
 
-We use Google Analytics, loaded through Google Tag Manager, to see how the site is used: which pages people visit, the approximate location a visit comes from (based on IP address), and the kind of device and browser in use. We read these reports in aggregate to decide what to improve. [Google's privacy policy](https://policies.google.com/privacy) covers how Google handles this data.
+We use Google Analytics, loaded through Google Tag Manager, to see how our sites are used, including some of the maps and tools at betanyc.github.io: which pages people visit, the approximate location a visit comes from (based on IP address), and the kind of device and browser in use. We read these reports in aggregate to decide what to improve. [Google's privacy policy](https://policies.google.com/privacy) covers how Google handles this data.
 
 ### Leaving a comment
 
@@ -160,6 +160,8 @@ When we change this policy, we will post the new version on this page, update th
 
 Questions, corrections, and requests about your information go to privacy@beta.nyc. A person reads that inbox. If the answer you get does not settle the matter, you can raise it with our executive director, Noel Hidalgo, through the same address.
 
+**What changed on December 4, 2026.** We added the maps and tools we publish at betanyc.github.io, such as BikeStat, to what this policy covers. Some of them will use Google Analytics, as described under "Visiting our sites." BikeStat does not use it yet. We are describing it here first, which is the order we promised.
+
 **What changed on November 26, 2026.** We rewrote "Reporting a data problem or sending feedback" as "Writing to us through our tools," so one set of rules covers every tool that has a form for writing to us, including the Law Reader's new form for suggesting better picture descriptions. The section now says that some forms send a random code that your browser keeps, why, and that it links your reports together if you give your name on one; that a box lets you choose to be thanked by name, and that for now nothing we publish names anyone; that a staff member checks every report before we use it or pass a problem on; and that when we pass a problem on, we do not say who told us. The Law Reader's form is not live yet. We are describing it here first, which is the order we promised.
 
 **What changed on November 24, 2026.** We added SLAM's feedback form to the section on reporting a data problem, now called "Reporting a data problem or sending feedback." The SLAM form asks for a name and an email address, both optional; our November 18 note said our form did not ask for either. The section now says how we handle them: we use them only to follow up, store them with the report in the same private repository, never publish them, and do not send them to Akismet. The form is not live yet. We are describing it here first, which is the order we promised.
@@ -174,4 +176,4 @@ Questions, corrections, and requests about your information go to privacy@beta.n
 
 This policy is adapted in part from [NTEN's Sample Privacy Policy](https://word.nten.org/wp-content/uploads/2021/10/Sample-Privacy-Policy.pdf) (2021), with thanks. We license it under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/): if your organization needs a privacy policy, you are welcome to copy this one, adapt it, and share what works.
 
-Last revised: November 26, 2026
+Last revised: December 4, 2026
