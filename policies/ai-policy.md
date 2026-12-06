@@ -1,10 +1,10 @@
 # BetaNYC AI Policy
 
-> Canonical web version: <https://beta.nyc/about/ai-policy> · Version 1.1 · Last reviewed 6 September 2026
+> Canonical web version: <https://beta.nyc/about/ai-policy> · Version 1.2 · Last reviewed 5 December 2026
 
 **An AI Governance Framework** *Adapted from the AI Policy Template by ANB Advisory (Afua Bruce & Rose Afriyie), September 2024.*
 
-**Version:** 1.1 **Last reviewed:** September 6, 2026 **Review cadence:** Every six months, or as needed — whichever comes first.
+**Version:** 1.2 **Last reviewed:** December 5, 2026 **Review cadence:** Every six months, or as needed — whichever comes first.
 
 ---
 
@@ -67,16 +67,17 @@ Specific AI tools and functions change regularly. Individual staff may want to u
 ### 2.3 Use-case-specific guidelines
 
 - **Meeting notes (AI notetakers / AI meeting companions):** Permitted with consent from all participants — for both internal and external meetings. Staff must inform participants at the start of the meeting and offer a chance to opt out.
+- **Captions and transcripts of recorded public events:** Permitted. When people register, on a sign in the room, and from the stage, we say that the session is recorded and transcribed with AI tools. Anyone who does not want to be transcribed can use a question card. For online events, they can type in the chat.
 - **Translation:** Permitted for drafting. A fluent human speaker of the target language must review any translated material before public release.
 - **Research** (background on individuals, peer organizations, market trends, civic data context): Permitted with **source verification**. If AI-generated research is shared internally or externally, the use of AI must be disclosed alongside the verified sources. *(Note: research is a deliberate exception to the "no disclosure required" rule for internal written content in Section 2.2 — the higher bar reflects the source-verification risk specific to AI-generated research.)*
 - **Brainstorming and editing** (revising human-generated drafts, ideation, structure feedback): Permitted, subject to the data-tier rules in Section 3. Tier 2 (sensitive) content may not be pasted into an AI tool without approval.
 - **Analysis and prediction** (e.g., analyzing 311 data, predicting attendance, summarizing constituent feedback): Permitted with **methodology documentation**, **human verification of results**, and **disclosure** when results inform decisions or are shared.
 
-### 2.4 Wholesale use of generative AI output
+### 2.4 Reviewing generative AI output
 
-Generative AI output **must always be human-modified or verified** before being relied upon, shared, or published. Raw AI output may not be used wholesale.
+Staff make a **good-faith effort to review** generative AI output before it is relied upon, shared, or published, so it reflects what actually happened and what was said.
 
-**Documentation of the review** should be retained with the project itself — in the relevant project folder, shared drive, or team notes/documentation. The form of documentation can be lightweight (a comment, a changelog, a short note), but every project that uses AI output should carry a record that a human reviewed it.
+**Documentation of the review** should be retained with the project itself — in the relevant project folder, shared drive, or team notes/documentation. The form of documentation can be lightweight (a comment, a changelog, a short note).
 
 ### 2.5 Contractors
 
@@ -107,6 +108,7 @@ AI tools use a lot of data. The tools themselves are trained from different data
 - **Tier 1: Less sensitive.** This includes publicly available program names and descriptions, high-level budget information, etc., as well as internal draft documents.
   - Written and promotional text (blog drafts, newsletter copy, social media drafts)
   - Summary statistics and anonymized demographics
+  - Audio of public, recorded events, and the captions and transcripts made from it
 - **Tier 2: More sensitive.** This includes personally identifiable data[^4] including but not limited to: individual client or staff names, social security numbers, financial information tied to specific individuals, phone numbers, email addresses; information covered under non-disclosure agreements or other data-sharing agreements.
   - PII (names, emails, phone numbers, SSNs, individual-level financials)
   - Community member, hackathon participant, and event attendee lists
@@ -132,7 +134,7 @@ Regular reviews of data and AI tools will be conducted by a committee consisting
 - **Lab Director** (CTO equivalent)
 - **Chief of Staff** (or their designee)
 
-This committee will meet **quarterly** and will document any decisions made in this meeting in a **shared project folder**, with a notification to all staff via **Slack and email** so that decisions are visible across the organization.
+This committee will meet **quarterly** and will document any decisions made in this meeting in a **shared project folder**, with a notification to all staff via **Discord and email** so that decisions are visible across the organization.
 
 ### 3.4 Vendors
 
@@ -192,7 +194,7 @@ Inspired by the NIST Framework[^8], we will support the development of privacy-e
 - **De-identification**
   - Data collection practices will require the minimum amount of PII needed to achieve our mission and satisfy our agreements.
   - We will store data in our database in a way that minimizes harm in the event of a breach.
-  - We will anonymize or de-identify any data that we may handle in the course of our work, stripping away identifiable information and ensuring data cannot be traced back to specific individuals.
+  - Where we can, we will anonymize or de-identify data that we handle in the course of our work, stripping away identifiable information and ensuring data cannot be traced back to specific individuals.
 - **Aggregation**
   - We will present data from our database in aggregate when possible.
   - We will ensure we have the proper consent from users (constituents/consumers/anyone providing data) in place if deviations from an aggregate summary standard are needed.

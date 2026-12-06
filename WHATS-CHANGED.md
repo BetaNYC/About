@@ -7,6 +7,12 @@ This page lists the changes to this repository, BetaNYC's public copy of its org
 
 There is no separate website for this page: this file on GitHub is the page. To report a mistake in this repository or ask for a change, [open an issue on GitHub](https://github.com/BetaNYC/About/issues).
 
+## 2026-12-05: Privacy Policy version 2.10, AI Policy version 1.2, Anti-Harassment Policy version 2.3
+
+- **Tags:** Site
+- **What changed:** Three policies were updated together and copied in. The Privacy Policy adds Luma, a new event registration service; a section on photos and recordings at our events (lanyards and name tags, notice before recording, question cards); a section on how we use AI tools; where to send an appeal; and two kinds of conduct records to "How long we keep things". The AI Policy covers captions and transcripts of recorded public events and asks for a good-faith review of AI output. The Anti-Harassment Policy asks everyone to respect the lanyard and name tag colors before photographing or recording someone, and says where to send an appeal. The Code of Conduct text is unchanged. A snapshot of the new Code of Conduct and Anti-Harassment page is in [policies/archive/](policies/archive/).
+- **More detail:** [The Privacy Policy](policies/privacy-policy.md), [the AI Policy](policies/ai-policy.md), [the Code of Conduct and Anti-Harassment Policy](policies/code-of-conduct.md)
+
 ## 2026-12-04: Privacy Policy version 2.9
 
 - **Tags:** Site
