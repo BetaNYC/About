@@ -4,13 +4,13 @@ BetaNYC is a civic organization dedicated to improving lives in New York through
 
 ## What this policy covers
 
-This policy applies to www.beta.nyc, every subdomain of beta.nyc, betanyc.us, and betanyc.org, and to the maps and tools we publish at betanyc.github.io. It also covers the newsletter signups, event registrations, and donations we run through outside services, the platforms where our community gathers, and the tools we keep our records in. Those services and platforms have their own privacy policies, and we link to them below.
+This policy applies to www.beta.nyc, every subdomain of beta.nyc, betanyc.us, and betanyc.org, to the maps and tools we publish at betanyc.github.io, and to the sites we run for our programs: citycamp.nyc, schoolofdata.nyc, and opendataweek.nyc. It also covers the newsletter signups, event registrations, and donations we run through outside services, the platforms where our community gathers, and the tools we keep our records in. Those services and platforms have their own privacy policies, and we link to them below.
 
 ## What we collect and why
 
 ### Visiting our sites
 
-We count visits to see how our sites are used, including the maps and tools we publish at betanyc.github.io. Depending on the site, we use Google Analytics, loaded through Google Tag Manager, or GoatCounter, an open-source counter that sets no cookies. These tools record which pages people visit, the site a visit came from, the approximate location a visit comes from (based on IP address), and the kind of device and browser in use. We read these reports in aggregate to decide what to improve. [Google's privacy policy](https://policies.google.com/privacy) and [GoatCounter's privacy notes](https://www.goatcounter.com/help/privacy) cover how each handles this data.
+We count visits to see how our sites are used, including the maps and tools we publish at betanyc.github.io. Depending on the site, we use Google Analytics or GoatCounter, an open-source counter that sets no cookies. These tools record which pages people visit, the site a visit came from, the approximate location a visit comes from (based on IP address), and the kind of device and browser in use. We read these reports in aggregate to decide what to improve. [Google's privacy policy](https://policies.google.com/privacy) and [GoatCounter's privacy notes](https://www.goatcounter.com/help/privacy) cover how each handles this data.
 
 ### Leaving a comment
 
@@ -36,9 +36,26 @@ Mailchimp records whether you open an issue and which links you click, and it as
 
 ### Registering for an event
 
-We use Eventbrite and Ti.to for event registration, and Sched for the schedule at NYC School of Data. Your name, email address, and whatever else the form asks for are collected on those platforms under [Eventbrite's privacy policy](https://www.eventbrite.com/privacypolicy), [Ti.to's privacy policy](https://ti.to/privacy), and [Sched's privacy policy](https://sched.com/privacy). Online events and office hours run on Zoom; joining one is governed by [Zoom's privacy statement](https://www.zoom.com/en/trust/privacy/privacy-statement/).
+We use Ti.to and Luma for event registration, and Sched for the schedule at NYC School of Data. Your name, email address, and whatever else the form asks for are collected on those platforms under [Ti.to's privacy policy](https://ti.to/privacy), [Luma's privacy policy](https://luma.com/privacy-policy), and [Sched's privacy policy](https://sched.com/privacy). Online events and office hours run on Zoom; joining one is governed by [Zoom's privacy statement](https://www.zoom.com/en/trust/privacy/privacy-statement/). Through 2024, we also used Eventbrite.
 
-Registrations and attendance from those platforms are copied into CiviCRM, our own database, so our record of who has taken part is not scattered across services we may stop using. That includes past events: we are bringing our event history since 2019 into one place. For online events, that record is the list of who joined, which Zoom gives us as the host.
+Registrations and attendance from Ti.to, Luma, and Zoom are copied into CiviCRM, our own database, so our record of who has taken part is not scattered across services we may stop using. That includes past events: we are bringing our event history into one place, including registrations from Eventbrite. For online events, that record is the list of who joined, which Zoom gives us as the host.
+
+
+#### Registering on Luma
+
+You do not need a Luma account to register. If your email address already has one, Luma attaches your registration to it, even if you do not sign in. Luma emails you a confirmation with a calendar invite, reminders before the event, and a request for feedback afterward, and it records whether you open those emails and click their links. For an online event, you get your own join link, and Luma records when you use it. If you add a phone number to your Luma account, Luma may text you reminders.
+
+Luma adds everyone who registers to our list of contacts on Luma. Any email we send you through Luma has an unsubscribe link, and once you use it, we cannot add you back. We use that list, and the lists in our other registration services, to tell you about our events, including new ones. Luma can also show a list of who is going on an event page. We try to keep that list turned off for our events, but some services do not let us control it.
+
+Luma stores data mainly in the United States and uses outside companies to run its service, including AI services. It publishes the list of those companies on its [sub-processors page](https://luma.com/subprocessors). To see or delete what Luma holds about you, contact Luma at support@luma.com. This policy covers only what we do. For what a registration service holds about you, ask that service directly.
+
+### Photos and recordings at our events
+
+At our larger in-person events, you choose a black or red lanyard when you arrive. Black means you are fine with being photographed. Red means we ask you first. At smaller events, we use colored name tags instead; the colors depend on what we can buy, so we tell you at the door which color means what. We may post photos from our events on our websites and social media. If you do not want to be photographed, choose the lanyard or name tag that says so. The lanyards and name tags are about photos. In a recorded session, the camera may also show people in the room, so we try to set aside part of the room the camera does not show. Unless a parent or guardian has given permission, we do not post a photo in which a child under 13 can be identified.
+
+Some sessions are recorded, and we post most recordings of public sessions on our YouTube channel, with captions. We make the captions and transcripts with AI tools, so if you speak in a recorded session, what you say is transcribed. When a session will be recorded, we say so when you register, on a sign in the room, and from the stage before recording starts. If you want to ask a question without being on camera or in the transcript, fill out a question card and we will read your question aloud. We ask speakers for permission to record them before the event.
+
+Before we record an online event, we tell everyone that recording is about to begin and ask you to turn off your camera first, so you can keep your face off the recording. If you unmute and speak, your voice and the name you use in Zoom are on the recording. You can take part without speaking by typing in the chat. The chat is saved with our event records and is not part of what we publish.
 
 ### Donating
 
@@ -105,9 +122,29 @@ We also keep our membership, donation, and event records in CiviCRM, an open-sou
 
 ### When someone is asked to leave
 
-Rarely, we ask someone to stop taking part in BetaNYC. When that happens we keep a record of the decision, including the person's name and the reason for it, so the decision holds everywhere we gather rather than only in the room where it was made. That decision is made under our [Code of Conduct](https://www.beta.nyc/code-of-conduct-anti-harassment-policy/), which sets out how it is reached and how to appeal it. That record does not stop our newsletter reaching you.
+Rarely, we ask someone to stop taking part in BetaNYC. When that happens we keep a record of the decision, including the person's name and the reason for it, so the decision holds everywhere we gather rather than only in the room where it was made. That decision is made under our [Code of Conduct](https://www.beta.nyc/code-of-conduct-anti-harassment-policy/). You can send an appeal to saferspaces@beta.nyc. That record does not stop our newsletter reaching you.
 
 Our Mailchimp newsletter list and our CiviCRM records are separate systems, and information moves in one direction only: from Mailchimp into CiviCRM. If you unsubscribe, that is recorded in CiviCRM as well, so the newsletter does not find its way back to you from somewhere else. Unsubscribing from the newsletter stops the newsletter. It does not stop other mail you asked for, such as a receipt or a note to donors. Those are separate choices, and you can make each one separately. If you are a subscriber, we keep a record of that so we know you are part of this community. Nothing moves the other way: giving or attending does not subscribe you to the newsletter, and we do not add anyone to the newsletter from our records.
+
+## How we use AI tools
+
+Our staff use AI tools in their work, under the rules in our [AI Policy](https://beta.nyc/about/ai-policy). We describe the kind of tool and where your information goes, rather than naming every product. We sometimes try new tools that this page does not name. To ask which tools we use now, write to privacy@beta.nyc.
+
+We use AI tools for three kinds of work:
+
+- Turning speech into text, such as captions, transcripts, and meeting notes.
+- Helping draft and edit our writing, such as emails, documents, and posts.
+- Helping analyze and summarize, such as sorting feedback or summarizing a long document.
+
+Some of these tools run on our own computers or servers, and what they process stays there. Others are outside services that receive what we send them and process it under their own terms. For captions and transcripts of our events, we use and try out several outside speech-to-text services, which receive the event audio.
+
+These rules come from our AI Policy:
+
+- We make a good-faith effort to review what AI tools produce, so it reflects what actually happened and what was said. We try to review every caption file before we post it; some get only an automatic spelling check.
+- If we use an AI notetaker in a meeting, we tell everyone at the start, and anyone can say no.
+- For sensitive information, we prefer tools that run on our own computers or servers.
+- We do not put confidential information into AI tools, and we limit the personal information we put into them.
+- We prefer tools that let us keep our information out of the tool maker's training data.
 
 ## What we don't do
 
@@ -115,7 +152,7 @@ Our Mailchimp newsletter list and our CiviCRM records are separate systems, and 
 - We do not sell or rent personal information, to anyone, for any purpose.
 - We do not track you beyond what is described on this page.
 - The only automatic decisions we make are the spam screening on comments and on reports sent through our tools, and the Discord access check described above, which reads your record to decide whether the member areas are open to you. A person can always review any of them; email privacy@beta.nyc.
-- Beyond the services named above, we do not share personal information with anyone unless the law requires it.
+- Beyond the services named above and the kinds of AI services described in "How we use AI tools," we do not share personal information with anyone unless the law requires it.
 
 If we ever receive a government or legal demand for personal information, we will disclose only what the law actually requires, and we will tell the affected person unless the law forbids us from doing so.
 
@@ -134,11 +171,15 @@ Pages here sometimes embed videos, maps, social media posts, and similar content
 - Donation records: as long as accounting and tax rules require.
 - The newsletter list: until you unsubscribe. Unsubscribed addresses stay on a do-not-mail record so the newsletter cannot reach you again by mistake, unless you ask us to delete you entirely (see "Your rights").
 - Newsletter open and click records: while you are subscribed.
+- Recordings, captions, and transcripts of public sessions: kept as part of our public archive.
+- Zoom chat logs: no fixed schedule; we keep them while they are relevant to the work.
+- Recordings we do not post, transcripts of private meetings, and notes from AI notetakers: no fixed schedule; we keep them while they are relevant to the work.
 - Ordinary email: no fixed schedule; we keep correspondence while it is relevant to the work.
 - Contact, event, and program records, including a Discord account ID and a record of Slack membership: no fixed schedule; we keep them while they are relevant to the work.
 - A child's registration details: no longer than we need to run and account for the program.
 - Messages that mention our Discord bot, and the replies around them: kept indefinitely for staff review, and reviewed every year. You can ask us to delete yours; see "Your rights."
 - Alerts from Discord's safety filters, which carry the blocked text, the author, and the channel: no fixed schedule; we keep them while they are relevant to the work, like other moderation records.
+- Records of a decision to ask someone to stop taking part, and reports sent to saferspaces@beta.nyc: no fixed schedule; we keep them while they are relevant to the work.
 
 ## Your rights
 
@@ -154,11 +195,13 @@ We use this only to run that day's care or program. It never goes into our membe
 
 ## Changes to this policy
 
-When we change this policy, we will post the new version on this page, update the "Last revised" date below, and add a short note of what changed significantly. A change in what we collect will appear here before it appears in practice.
+When we change this policy, we will post the new version on this page, update the "Last revised" date below, and add a short note of what changed significantly. When what we collect changes, we update this page.
 
 ## Questions
 
 Questions, corrections, and requests about your information go to privacy@beta.nyc. A person reads that inbox. If the answer you get does not settle the matter, you can raise it with our executive director, Noel Hidalgo, through the same address.
+
+**What changed on December 5, 2026.** We added Luma, a new event registration service we use alongside Ti.to, and what to know before you register on it. We added a section on photos and recordings at our events: the black and red lanyards and the colored name tags, our rule on photos of children, the notice we give before we record, question cards, asking speakers' permission to record, and asking people to turn off their cameras before we record online. We added a section on how we use AI tools, by the kind of work they do and where your information goes. We added those kinds of AI services to the short list of who we share information with, and added recordings, transcripts, notetaker notes, and Zoom chat logs to how long we keep things, along with records of a decision to ask someone to stop taking part and reports sent to saferspaces@beta.nyc. We said you can appeal such a decision by writing to saferspaces@beta.nyc. We said which platforms we copy registrations from into CiviCRM, Ti.to, Luma, and Zoom, including our past Eventbrite registrations. We moved Eventbrite to the past tense; our last events on it were in 2024. And we added three of our program sites, citycamp.nyc, schoolofdata.nyc, and opendataweek.nyc, to the sites this policy covers.
 
 **What changed on December 4, 2026 (second update).** We now describe how we count visits in general terms, and added GoatCounter, an open-source visit counter that sets no cookies, to the tools we use.
 
@@ -178,4 +221,4 @@ Questions, corrections, and requests about your information go to privacy@beta.n
 
 This policy is adapted in part from [NTEN's Sample Privacy Policy](https://word.nten.org/wp-content/uploads/2021/10/Sample-Privacy-Policy.pdf) (2021), with thanks. We license it under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/): if your organization needs a privacy policy, you are welcome to copy this one, adapt it, and share what works.
 
-Last revised: December 4, 2026
+Last revised: December 5, 2026

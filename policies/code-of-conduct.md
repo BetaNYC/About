@@ -1,6 +1,6 @@
 # Code of Conduct & Anti-Harassment Policy
 
-> Canonical web version: <https://www.beta.nyc/code-of-conduct-anti-harassment-policy/> · Last updated 24 September 2026 · Prior versions: [archive/](archive/)
+> Canonical web version: <https://www.beta.nyc/code-of-conduct-anti-harassment-policy/> · Last updated 5 December 2026 · Prior versions: [archive/](archive/)
 
 Equality and community equity are two core components of building a vibrant civic hacker / civic technology / public interest technology / open data / service design community.
 
@@ -15,7 +15,7 @@ These documents are our community foundation and are living documents. Each year
 
 Feel free to suggest feedback at [saferspaces@beta.nyc](mailto:saferspaces@beta.nyc).
 
-These documents were last updated on 24 September 2026.
+These documents were last updated on 5 December 2026.
 
 ## Code of Conduct
 
@@ -69,7 +69,7 @@ For hybrid events, we identify both an in-room contact and an online moderator a
 
 ### Recording, photography, and screenshots
 
-We announce at the start of a session when it is being recorded. Ask before photographing or recording individual participants, and respect a "no" without argument. Do not share screenshots of private conversations or of other participants without their consent.
+We announce at the start of a session when it is being recorded. Respect the lanyard and name tag colors described in our [privacy policy](https://www.beta.nyc/privacy-policy/). If someone has chosen not to be photographed or recorded, or you are not sure, ask first, and respect a "no" without argument. Do not share screenshots of private conversations or of other participants without their consent.
 
 ### Reporting
 
@@ -88,6 +88,8 @@ When you contact the Safer Spaces Team or an ombudsperson, we will acknowledge y
 If a report involves an ombudsperson, that person takes no part in handling it. A report involves an ombudsperson when they are the subject of it, when they raised it, or when they have a close personal or professional relationship with someone involved.
 
 Ombudspeople who saw the conduct themselves are treated differently, and we want to be clear about why. Where three or more of them directly witnessed the same thing, they may take part in deciding it, because at that point the question is not whether it happened. Two safeguards apply whenever that happens. Each of them writes down their own account before discussing it with the others, so that several accounts are genuine corroboration rather than one person's version agreed to by colleagues. And at least one ombudsperson who did not witness the conduct stays out of the decision entirely, so that an appeal is heard by someone independent of it.
+
+You can send an appeal to [saferspaces@beta.nyc](mailto:saferspaces@beta.nyc).
 
 Retaliation against anyone who reports a concern in good faith, or who participates in a review, is itself a violation of this policy.
 
