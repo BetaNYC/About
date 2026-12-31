@@ -28,6 +28,24 @@ Your report, with your name and email if you give them, is stored in a private G
 
 A BetaNYC staff member reads every report and decides what to do with it. We do not use a suggestion, publish a correction, or pass a problem on to a government agency or a publisher until a person at BetaNYC has checked it. When we pass a problem on, we send what is wrong, not who told us.
 
+### Using our civic data tools (mcp.beta.nyc)
+
+Our civic data tools let an AI app look things up in New York public records for you. Anyone can make a free account. You sign in to use the tools.
+
+When you make an account, WorkOS, the sign-in service we use, keeps your email address, under [WorkOS's privacy policy](https://workos.com/legal/privacy). If you sign in with Google, WorkOS may also keep your name and picture. If you set a password, it goes to WorkOS, and we never see it. We use your email address to check which tools you can open. Staff, people we invite, and people who give $5 a month or more can open more of them. If we invite you or you give monthly, we keep the email addresses we have for you on a list on our server, so the tools can let you in. For monthly donors, that list is copied from CiviCRM.
+
+When you make a free account, we also save your email address in CiviCRM, our contact list, and note that you have a free account. Your email address, account ID, and newsletter choice wait on our server until that is done. We do this when you sign up on our page or first use the tools. If you are new there, we save your account ID too. If you are already there, we keep using the main address we have for you. We may email you an invitation to a BetaNYC event about these tools; you can unsubscribe from those. If you ask for a newsletter, we add your email address to Mailchimp, which sends it. If you left that newsletter before, we will not add you back.
+
+When you use the tools, we log your account ID, the time, the tool, whether it worked, the app you used, and your IP address. We do not log your questions or the answers, with one exception: if a tool breaks, the error we log could repeat a few of your words, up to 200 characters. We delete these logs after 30 days. Older backup copies, made before January 1, 2027, still exist. Logs from before December 18, 2026 also include email addresses. When you open some pages at mcp.beta.nyc, such as the How to connect page, we log the time and your IP address.
+
+To limit how much one person can use the tools, we keep your account ID and the time of each use for about a day.
+
+We also keep a count of how many times each account uses the tools each month, for 2 years. It does not say which tools. We keep totals for each tool too. They do not say who used it. For BetaNYC staff accounts, we keep a record of who used which tool for 2 years.
+
+The AI app you use sees your questions and the answers. Its own privacy policy covers that.
+
+To delete your account, email mcp@beta.nyc from the address you signed up with. We erase its monthly counts too. Logs stay until they expire, and older backup copies remain. If you also gave or came to an event, we keep that record. We will tell you what is left.
+
 ### Subscribing to the newsletter
 
 When you sign up for our weekly newsletter, your name and email address go to Mailchimp, the service that delivers it, under [Mailchimp's privacy policy](https://mailchimp.com/legal/privacy/) (Mailchimp is an Intuit company, so that link opens Intuit's privacy statement). Every issue includes an unsubscribe link.
@@ -151,7 +169,7 @@ These rules come from our AI Policy:
 - We do not run ads, and no advertising network operates on our sites.
 - We do not sell or rent personal information, to anyone, for any purpose.
 - We do not track you beyond what is described on this page.
-- The only automatic decisions we make are the spam screening on comments and on reports sent through our tools, and the Discord access check described above, which reads your record to decide whether the member areas are open to you. A person can always review any of them; email privacy@beta.nyc.
+- The only automatic decisions we make are the spam screening on comments and on reports sent through our tools, the Discord access check described above, which reads your record to decide whether the member areas are open to you, and the checks on our civic data tools, which decide which tools you can open and limit how many times you can use them in a minute and in a day. A person can always review any of them; email privacy@beta.nyc.
 - Beyond the services named above and the kinds of AI services described in "How we use AI tools," we do not share personal information with anyone unless the law requires it.
 
 If we ever receive a government or legal demand for personal information, we will disclose only what the law actually requires, and we will tell the affected person unless the law forbids us from doing so.
@@ -169,6 +187,9 @@ Pages here sometimes embed videos, maps, social media posts, and similar content
 - Comments and their metadata: indefinitely.
 - Reports sent through our tools: no fixed schedule; we keep them while they are relevant to the work.
 - Donation records: as long as accounting and tax rules require.
+- Logs of use of our civic data tools: 30 days. Older backup copies, made before January 1, 2027, still exist.
+- The monthly count of how many times each account used those tools: 2 years.
+- The record of which BetaNYC staff account used which of those tools: 2 years.
 - The newsletter list: until you unsubscribe. Unsubscribed addresses stay on a do-not-mail record so the newsletter cannot reach you again by mistake, unless you ask us to delete you entirely (see "Your rights").
 - Newsletter open and click records: while you are subscribed.
 - Recordings, captions, and transcripts of public sessions: kept as part of our public archive.
@@ -201,6 +222,8 @@ When we change this policy, we will post the new version on this page, update th
 
 Questions, corrections, and requests about your information go to privacy@beta.nyc. A person reads that inbox. If the answer you get does not settle the matter, you can raise it with our executive director, Noel Hidalgo, through the same address.
 
+**What changed on December 31, 2026.** Anyone can now make a free account for our civic data tools at mcp.beta.nyc. We added a section on those tools: what we save when you make an account, what we log when you use the tools, and how long we keep it. Before this, the tools were already in use by staff, invited guests, and monthly donors, and this page did not name them; that was a gap on our part. We also said that ticking a newsletter box when you make a free account adds you to that newsletter, and that these tools check your access and limit your use automatically. Logs used to be kept for 90 days and copied into our backups; now they are kept for 30 days and left out. For BetaNYC staff accounts, we now keep a record of who used which tool for 2 years.
+
 **What changed on December 5, 2026.** We added Luma, a new event registration service we use alongside Ti.to, and what to know before you register on it. We added a section on photos and recordings at our events: the black and red lanyards and the colored name tags, our rule on photos of children, the notice we give before we record, question cards, asking speakers' permission to record, and asking people to turn off their cameras before we record online. We added a section on how we use AI tools, by the kind of work they do and where your information goes. We added those kinds of AI services to the short list of who we share information with, and added recordings, transcripts, notetaker notes, and Zoom chat logs to how long we keep things, along with records of a decision to ask someone to stop taking part and reports sent to saferspaces@beta.nyc. We said you can appeal such a decision by writing to saferspaces@beta.nyc. We said which platforms we copy registrations from into CiviCRM, Ti.to, Luma, and Zoom, including our past Eventbrite registrations. We moved Eventbrite to the past tense; our last events on it were in 2024. And we added three of our program sites, citycamp.nyc, schoolofdata.nyc, and opendataweek.nyc, to the sites this policy covers.
 
 **What changed on December 4, 2026 (second update).** We now describe how we count visits in general terms, and added GoatCounter, an open-source visit counter that sets no cookies, to the tools we use.
@@ -221,4 +244,4 @@ Questions, corrections, and requests about your information go to privacy@beta.n
 
 This policy is adapted in part from [NTEN's Sample Privacy Policy](https://word.nten.org/wp-content/uploads/2021/10/Sample-Privacy-Policy.pdf) (2021), with thanks. We license it under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/): if your organization needs a privacy policy, you are welcome to copy this one, adapt it, and share what works.
 
-Last revised: December 5, 2026
+Last revised: December 31, 2026
